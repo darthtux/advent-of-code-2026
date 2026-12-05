@@ -10,10 +10,18 @@ When you want to fetch the first part of an Advent of Code day, use this skill.
 ## Steps
 
 1. Ask the user for the day number (1-25)
-2. Fetch the problem description from `https://adventofcode.com/2026/day/X` where X is the day number
+2. Fetch the problem description using curl from `https://adventofcode.com/2026/day/X` where X is the day number
 3. Extract the problem text from the page
 4. Save the problem description to `day-X/part-1.txt`
-5. Notify the user when complete
+5. ensure that the lines are removed from the end of the file
+
+```
+To play, please identify yourself via one of these services:
+
+[GitHub] [Google] [Twitter] [Reddit] - [How Does Auth Work?]
+```
+
+6. Notify the user when complete
 
 ## Notes
 
