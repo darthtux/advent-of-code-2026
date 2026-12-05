@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 """Solve Day 2, Part 1: Calculate robot travel distance for a waypoint pattern."""
 
-from collections import Counter
-
 
 def simulate(program):
     pattern = "roygbv"
@@ -11,7 +9,6 @@ def simulate(program):
 
     for instruction in program:
         search_start = position + 1
-        color_index = pattern.index(instruction)
 
         found = False
         check_pos = search_start

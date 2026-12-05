@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 """Solve Day 3, Part 1: Count squares formed by trees in a grid."""
 
-from collections import Counter
-
 
 def count_squares(grid):
     rows = len(grid)

@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 """Solve Day 4, Part 1: Find minimum instructions to reproduce each barcode."""
 
-from collections import Counter
-
 
 def can_reproduce(pattern, barcode):
     """Check if pattern can reproduce the barcode (ignoring ? wildcards)."""
@@ -38,7 +36,7 @@ def find_min_instructions(barcode):
                 valid = False
                 break
             elif len(required_chars) == 1:
-                pattern.append(list(required_chars)[0])
+                pattern.append(next(iter(required_chars)))
             else:
                 # No constraint, pick 'r' as default
                 pattern.append("r")
